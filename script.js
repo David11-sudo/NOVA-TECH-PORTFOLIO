@@ -1,18 +1,22 @@
+// NOVA TECHNOLOGY WEBSITE
 
-const menuButton = document.getElementById("menuButton");
-const navigation = document.getElementById("navigation");
+// Mobile navigation
+const menuToggle = document.getElementById("menuToggle");
+const navLinks = document.getElementById("navLinks");
 
-menuButton.addEventListener("click", function () {
-    navigation.classList.toggle("show");
+menuToggle.addEventListener("click", function () {
+    navLinks.classList.toggle("active");
 });
 
-document.querySelectorAll("#navigation a").forEach(function (link) {
+// Close menu after clicking a navigation link
+document.querySelectorAll(".nav-links a").forEach(function (link) {
     link.addEventListener("click", function () {
-        navigation.classList.remove("show");
+        navLinks.classList.remove("active");
     });
 });
 
+// Automatically update copyright year
 document.getElementById("year").textContent =
     new Date().getFullYear();
 
-console.log("NOVA Technology Portfolio is running!");
+console.log("NOVA Technology website loaded successfully.");

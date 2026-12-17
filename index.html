@@ -1,461 +1,484 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>NOVA Technology | Professional Portfolio</title>
-
-    <meta name="description"
-        content="NOVA Technology portfolio showcasing Python development, automation, web development, cybersecurity, networking and business software projects.">
-
-    <meta name="keywords"
-        content="Python developer, automation, web development, cybersecurity, networking, technology portfolio">
-
+    <meta name="description" content="NOVA Technology - Software development, Python automation, cybersecurity, web development and digital solutions.">
+    <meta name="keywords" content="NOVA Technology, software development, Python, cybersecurity, automation, web development">
     <meta name="author" content="NOVA Technology">
 
-    <meta name="theme-color" content="#07111f">
+    <title>NOVA Technology | Building Digital Solutions</title>
 
     <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
 
 <body>
 
-    <!-- HEADER -->
-    <header class="header">
+<header class="header">
+    <nav class="navbar container">
 
         <a href="#home" class="logo">
-            NOVA<span>.</span>
+            NOVA<span>TECH</span>
         </a>
 
-        <nav id="navigation">
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
-            <a href="#skills">Skills</a>
-            <a href="#projects">Projects</a>
-            <a href="#contact">Contact</a>
-        </nav>
-
-        <button class="menu-button" id="menuButton"
-            aria-label="Toggle navigation" aria-expanded="false">
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
             ☰
         </button>
 
-    </header>
-
-    <main>
-
-        <!-- HERO SECTION -->
-        <section class="hero" id="home">
-
-            <div class="hero-content">
-
-                <p class="eyebrow">
-                    WELCOME TO MY TECHNOLOGY PORTFOLIO
-                </p>
-
-                <h1>
-                    Building Technology.
-                    <span>Solving Real Problems.</span>
-                </h1>
-
-                <p class="hero-description">
-                    I am a developing technology professional
-                    focused on Python programming, software
-                    development, automation, cybersecurity,
-                    networking and intelligent business solutions.
-                </p>
-
-                <div class="hero-buttons">
-
-                    <a href="#projects" class="primary-button">
-                        Explore My Projects
-                    </a>
-
-                    <a href="#contact" class="secondary-button">
-                        Contact Me
-                    </a>
-
-                </div>
-
-                <p class="availability">
-                    ● Open to entry-level opportunities and freelance work
-                </p>
-
-            </div>
-
-            <div class="hero-card">
-
-                <div class="code-window">
-
-                    <div class="window-top">
-                        <span></span>
-                        <span></span>
-                        <span></span>
-                    </div>
-
-                    <pre><code>
-class NovaTechnology:
-
-    def __init__(self):
-        self.skills = [
-            "Python",
-            "Web Development",
-            "Cybersecurity",
-            "Networking",
-            "Automation"
-        ]
-
-    def build(self):
-        return "Technology Solutions"
-
-developer = NovaTechnology()
-
-print(developer.build())
-                    </code></pre>
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- ABOUT SECTION -->
-        <section class="section" id="about">
-
-            <p class="eyebrow">GET TO KNOW ME</p>
-
-            <h2>About Me</h2>
-
-            <p class="section-description">
-                I am building practical technology skills through
-                hands-on learning, software development and
-                personal projects.
-            </p>
-
-            <p class="section-description">
-                My interests include Python programming,
-                business process automation, web development,
-                cybersecurity, networking and IT support.
-            </p>
-
-            <p class="section-description">
-                My goal is to develop reliable technology solutions
-                that help individuals and businesses solve
-                real-world problems.
-            </p>
-
-        </section>
-
-
-        <!-- SKILLS SECTION -->
-        <section class="section" id="skills">
-
-            <p class="eyebrow">MY TECHNICAL SKILLS</p>
-
-            <h2>Skills & Technologies</h2>
-
-            <p class="section-description">
-                Technologies I am studying and applying
-                through practical projects.
-            </p>
-
-            <div class="skills-grid">
-
-                <article class="skill-card">
-                    <h3>Python Programming</h3>
-                    <p>
-                        Python fundamentals, scripting,
-                        programming logic and application development.
-                    </p>
-                </article>
-
-                <article class="skill-card">
-                    <h3>Python Automation</h3>
-                    <p>
-                        File organization, Excel processing,
-                        reports and repetitive task automation.
-                    </p>
-                </article>
-
-                <article class="skill-card">
-                    <h3>Web Development</h3>
-                    <p>
-                        HTML, CSS, JavaScript and
-                        responsive website development.
-                    </p>
-                </article>
-
-                <article class="skill-card">
-                    <h3>Cybersecurity</h3>
-                    <p>
-                        Security fundamentals, defensive security
-                        and authorized ethical testing.
-                    </p>
-                </article>
-
-                <article class="skill-card">
-                    <h3>Networking</h3>
-                    <p>
-                        TCP/IP, DNS, IP addressing,
-                        network troubleshooting and fundamentals.
-                    </p>
-                </article>
-
-                <article class="skill-card">
-                    <h3>IT Support</h3>
-                    <p>
-                        Computer troubleshooting,
-                        software installation and technical support.
-                    </p>
-                </article>
-
-                <article class="skill-card">
-                    <h3>Business Software</h3>
-                    <p>
-                        Business applications, financial tracking
-                        and productivity solutions.
-                    </p>
-                </article>
-
-                <article class="skill-card">
-                    <h3>Developer Tools</h3>
-                    <p>
-                        Visual Studio Code, Git, GitHub
-                        and command-line tools.
-                    </p>
-                </article>
-
-            </div>
-
-        </section>
-
-
-        <!-- PROJECTS SECTION -->
-        <section class="section" id="projects">
-
-            <p class="eyebrow">MY TECHNOLOGY WORK</p>
-
-            <h2>Featured Projects</h2>
-
-            <p class="section-description">
-                Explore my software development, Python programming,
-                automation and cybersecurity projects.
-            </p>
-
-            <div class="projects-grid">
-
-                <article class="project-card">
-
-                    <span class="project-number">01</span>
-
-                    <h3>NOVA Money Tracker</h3>
-
-                    <p>
-                        Business management application for tracking
-                        sales, expenses, profit, inventory
-                        and customer debts.
-                    </p>
-
-                    <span class="status">Flagship Project</span>
-
-                </article>
-
-
-                <article class="project-card">
-
-                    <span class="project-number">02</span>
-
-                    <h3>Python ATM Banking System</h3>
-
-                    <p>
-                        Python application demonstrating deposits,
-                        withdrawals, balance management
-                        and transaction records.
-                    </p>
-
-                    <span class="status">Learning Project</span>
-
-                </article>
-
-
-                <article class="project-card">
-
-                    <span class="project-number">03</span>
-
-                    <h3>Python Automation Suite</h3>
-
-                    <p>
-                        Automating file organization,
-                        Excel data cleaning, invoice creation
-                        and business reports.
-                    </p>
-
-                    <span class="status">In Development</span>
-
-                </article>
-
-
-                <article class="project-card">
-
-                    <span class="project-number">04</span>
-
-                    <h3>NOVA Website Intelligence</h3>
-
-                    <p>
-                        Website analysis, source inspection
-                        and technical reporting tools.
-                    </p>
-
-                    <span class="status">Prototype</span>
-
-                </article>
-
-
-                <article class="project-card">
-
-                    <span class="project-number">05</span>
-
-                    <h3>NOVA Cybersecurity Kit</h3>
-
-                    <p>
-                        Business security policies,
-                        backup procedures, security checklists
-                        and incident response.
-                    </p>
-
-                    <span class="status">In Development</span>
-
-                </article>
-
-
-                <article class="project-card">
-
-                    <span class="project-number">06</span>
-
-                    <h3>NOVA School Manager</h3>
-
-                    <p>
-                        School administration software for
-                        students, fees, attendance
-                        and academic records.
-                    </p>
-
-                    <span class="status">In Development</span>
-
-                </article>
-
-            </div>
-
-        </section>
-
-
-        <!-- CAREER INTEREST SECTION -->
-        <section class="section">
-
-            <p class="eyebrow">CAREER INTERESTS</p>
-
-            <h2>What I Am Working Towards</h2>
-
-            <div class="skills-grid">
-
-                <article class="skill-card">
-                    <h3>Python Developer</h3>
-                    <p>
-                        Building practical applications
-                        and automation tools.
-                    </p>
-                </article>
-
-                <article class="skill-card">
-                    <h3>Automation Specialist</h3>
-                    <p>
-                        Helping businesses reduce
-                        repetitive manual work.
-                    </p>
-                </article>
-
-                <article class="skill-card">
-                    <h3>Cybersecurity Professional</h3>
-                    <p>
-                        Developing defensive security
-                        and ethical testing skills.
-                    </p>
-                </article>
-
-                <article class="skill-card">
-                    <h3>IT & Network Support</h3>
-                    <p>
-                        Developing technical troubleshooting
-                        and networking experience.
-                    </p>
-                </article>
-
-            </div>
-
-        </section>
-
-
-        <!-- CONTACT SECTION -->
-        <section class="section contact-section" id="contact">
-
-            <p class="eyebrow">LET'S CONNECT</p>
-
-            <h2>Have a Project or Opportunity?</h2>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact" class="nav-button">Contact</a></li>
+        </ul>
+
+    </nav>
+</header>
+
+<main>
+
+<!-- HERO SECTION -->
+
+<section class="hero" id="home">
+    <div class="container hero-content">
+
+        <div class="hero-text">
+            <span class="badge">WELCOME TO NOVA TECHNOLOGY</span>
+
+            <h1>
+                Building Technology.
+                <span>Solving Real Problems.</span>
+            </h1>
 
             <p>
-                I am interested in entry-level technology roles,
-                remote opportunities, freelance work
-                and practical collaborations.
+                We build practical digital solutions through software
+                development, Python automation, web technologies
+                and cybersecurity.
             </p>
 
             <div class="hero-buttons">
-
-                <a href="mailto:ikechukwud511@gmail.com"
-                   class="primary-button">
-                    Email Me
+                <a href="#projects" class="btn btn-primary">
+                    Explore Our Projects →
                 </a>
 
-                <a href="https://github.com/David11-sudo"
-                   target="_blank"
-                   rel="noopener noreferrer"
-                   class="secondary-button">
-                    My GitHub Profile
+                <a href="#contact" class="btn btn-outline">
+                    Work With Us
                 </a>
-
             </div>
 
-        </section>
+            <div class="hero-info">
+                <span>● Software Development</span>
+                <span>● Automation</span>
+                <span>● Cybersecurity</span>
+            </div>
+        </div>
 
-    </main>
+        <div class="hero-card">
+            <div class="terminal-top">
+                <span></span><span></span><span></span>
+                <small>NOVA_TERMINAL</small>
+            </div>
+
+            <div class="terminal-content">
+                <p class="green">nova@technology:~$</p>
+                <p>Building digital solutions...</p>
+                <p class="blue">Loading projects...</p>
+                <p class="green">[SUCCESS] Software development</p>
+                <p class="green">[SUCCESS] Python automation</p>
+                <p class="green">[SUCCESS] Cybersecurity</p>
+                <p class="blue">System status: Operational</p>
+                <p class="green">nova@technology:~$ <span class="cursor">_</span></p>
+            </div>
+        </div>
+
+    </div>
+</section>
 
 
-    <!-- FOOTER -->
-    <footer>
+<!-- ABOUT SECTION -->
 
-        <p>
-            © <span id="year"></span>
-            NOVA Technology Portfolio.
-        </p>
+<section class="section" id="about">
+    <div class="container">
 
-        <p>
-            Built with HTML, CSS and JavaScript.
-        </p>
+        <div class="section-heading">
+            <span>WHO WE ARE</span>
+            <h2>About NOVA Technology</h2>
+        </div>
 
-        <p>
-            <a href="https://github.com/David11-sudo"
-               target="_blank"
-               rel="noopener noreferrer">
-                GitHub
+        <div class="about-content">
+
+            <div>
+                <h3>Technology with a purpose.</h3>
+
+                <p>
+                    NOVA Technology is a growing digital technology
+                    initiative focused on developing practical software,
+                    automation tools and digital solutions.
+                </p>
+
+                <p>
+                    Our work focuses on solving everyday business
+                    challenges through technology, improving productivity
+                    and helping businesses embrace digital transformation.
+                </p>
+
+                <p>
+                    We are continuously developing our skills and building
+                    software projects in programming, web development
+                    and cybersecurity.
+                </p>
+            </div>
+
+            <div class="about-box">
+                <div class="stat">
+                    <h3>07+</h3>
+                    <p>Featured Projects</p>
+                </div>
+
+                <div class="stat">
+                    <h3>04+</h3>
+                    <p>Technology Areas</p>
+                </div>
+
+                <div class="stat">
+                    <h3>∞</h3>
+                    <p>Learning and Innovation</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- PROJECTS SECTION -->
+
+<section class="section projects-section" id="projects">
+    <div class="container">
+
+        <div class="section-heading">
+            <span>OUR WORK</span>
+            <h2>Featured Projects</h2>
+            <p>Explore the digital solutions being developed under NOVA.</p>
+        </div>
+
+        <div class="project-grid">
+
+            <article class="project-card">
+                <div class="project-icon">💰</div>
+                <span class="project-category">FINANCIAL SOFTWARE</span>
+                <h3>NOVA Money Tracker</h3>
+                <p>
+                    A business financial management application for
+                    tracking sales, expenses, profits, inventory
+                    and customer debts.
+                </p>
+                <div class="tags">
+                    <span>JavaScript</span>
+                    <span>HTML</span>
+                    <span>CSS</span>
+                </div>
+                <a href="https://github.com/David11-sudo?tab=repositories"
+                   target="_blank" rel="noopener noreferrer" class="project-link">
+                    Explore Source Code →
+                </a>
+            </article>
+
+
+            <article class="project-card">
+                <div class="project-icon">🏫</div>
+                <span class="project-category">EDUCATION TECHNOLOGY</span>
+                <h3>NOVA School Manager</h3>
+                <p>
+                    A school management software concept for student
+                    records, attendance, fees, classes and academic results.
+                </p>
+                <div class="tags">
+                    <span>React</span>
+                    <span>TypeScript</span>
+                    <span>Web</span>
+                </div>
+                <a href="https://github.com/David11-sudo?tab=repositories"
+                   target="_blank" rel="noopener noreferrer" class="project-link">
+                    Explore Source Code →
+                </a>
+            </article>
+
+
+            <article class="project-card">
+                <div class="project-icon">🌐</div>
+                <span class="project-category">WEB INTELLIGENCE</span>
+                <h3>NOVA Website Intelligence</h3>
+                <p>
+                    A Python-based website analysis and extraction
+                    project designed to inspect website structures
+                    and organize accessible website resources.
+                </p>
+                <div class="tags">
+                    <span>Python</span>
+                    <span>Flask</span>
+                    <span>HTML</span>
+                </div>
+                <a href="https://github.com/David11-sudo?tab=repositories"
+                   target="_blank" rel="noopener noreferrer" class="project-link">
+                    Explore Source Code →
+                </a>
+            </article>
+
+
+            <article class="project-card">
+                <div class="project-icon">🏦</div>
+                <span class="project-category">PYTHON DEVELOPMENT</span>
+                <h3>NOVA ATM Banking System</h3>
+                <p>
+                    A Python learning project demonstrating banking
+                    operations, account balances, deposits,
+                    withdrawals and transaction processing.
+                </p>
+                <div class="tags">
+                    <span>Python</span>
+                    <span>Programming</span>
+                </div>
+                <a href="https://github.com/David11-sudo?tab=repositories"
+                   target="_blank" rel="noopener noreferrer" class="project-link">
+                    Explore Source Code →
+                </a>
+            </article>
+
+
+            <article class="project-card">
+                <div class="project-icon">🛡️</div>
+                <span class="project-category">CYBERSECURITY</span>
+                <h3>NOVA Business Protection Kit</h3>
+                <p>
+                    A collection of practical cybersecurity
+                    resources covering password security,
+                    phishing awareness, backups and incident reporting.
+                </p>
+                <div class="tags">
+                    <span>Cybersecurity</span>
+                    <span>GRC</span>
+                    <span>Security</span>
+                </div>
+                <a href="https://github.com/David11-sudo?tab=repositories"
+                   target="_blank" rel="noopener noreferrer" class="project-link">
+                    Explore Source Code →
+                </a>
+            </article>
+
+
+            <article class="project-card">
+                <div class="project-icon">🌾</div>
+                <span class="project-category">WEB DEVELOPMENT</span>
+                <h3>Awelle Farm Website</h3>
+                <p>
+                    An agricultural business website showcasing
+                    Abakaliki rice, natural red palm oil and garri.
+                </p>
+                <div class="tags">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                </div>
+                <a href="https://github.com/David11-sudo?tab=repositories"
+                   target="_blank" rel="noopener noreferrer" class="project-link">
+                    Explore Source Code →
+                </a>
+            </article>
+
+
+            <article class="project-card">
+                <div class="project-icon">⚙️</div>
+                <span class="project-category">PYTHON AUTOMATION</span>
+                <h3>NOVA Automation Portfolio</h3>
+                <p>
+                    Python automation projects for file organization,
+                    Excel data cleaning, automated reports,
+                    invoice generation and email workflows.
+                </p>
+                <div class="tags">
+                    <span>Python</span>
+                    <span>Excel</span>
+                    <span>Automation</span>
+                </div>
+                <a href="https://github.com/David11-sudo?tab=repositories"
+                   target="_blank" rel="noopener noreferrer" class="project-link">
+                    Explore Source Code →
+                </a>
+            </article>
+
+        </div>
+
+        <div class="center">
+            <a href="https://github.com/David11-sudo?tab=repositories"
+               target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                View All GitHub Repositories →
             </a>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- SERVICES SECTION -->
+
+<section class="section" id="services">
+    <div class="container">
+
+        <div class="section-heading">
+            <span>WHAT WE DO</span>
+            <h2>Our Technology Services</h2>
+        </div>
+
+        <div class="service-grid">
+
+            <div class="service-card">
+                <div class="service-icon">💻</div>
+                <h3>Software Development</h3>
+                <p>
+                    Development of practical software applications
+                    and digital business solutions.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">🌍</div>
+                <h3>Web Development</h3>
+                <p>
+                    Modern websites and web applications
+                    for businesses and organizations.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">🐍</div>
+                <h3>Python Automation</h3>
+                <p>
+                    Automation of repetitive tasks, reports,
+                    spreadsheets and office workflows.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">🔐</div>
+                <h3>Cybersecurity</h3>
+                <p>
+                    Security awareness, basic security assessments
+                    and business protection resources.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- SKILLS SECTION -->
+
+<section class="section skills-section" id="skills">
+    <div class="container">
+
+        <div class="section-heading">
+            <span>OUR TECHNOLOGY STACK</span>
+            <h2>Skills & Technologies</h2>
+        </div>
+
+        <div class="skills-grid">
+
+            <div class="skill">Python</div>
+            <div class="skill">HTML5</div>
+            <div class="skill">CSS3</div>
+            <div class="skill">JavaScript</div>
+            <div class="skill">Flask</div>
+            <div class="skill">React</div>
+            <div class="skill">Git & GitHub</div>
+            <div class="skill">Networking</div>
+            <div class="skill">Cybersecurity</div>
+            <div class="skill">Automation</div>
+            <div class="skill">Linux Basics</div>
+            <div class="skill">Web Technologies</div>
+
+        </div>
+
+        <p class="skills-note">
+            Our technology capabilities are continuously developing
+            through practical projects and hands-on learning.
         </p>
 
-    </footer>
+    </div>
+</section>
 
 
-    <script src="script.js"></script>
+<!-- CONTACT SECTION -->
+
+<section class="section contact-section" id="contact">
+    <div class="container">
+
+        <div class="section-heading">
+            <span>LET'S CONNECT</span>
+            <h2>Work With NOVA</h2>
+            <p>
+                Have a software idea, business challenge or project?
+                Let's discuss how technology can help.
+            </p>
+        </div>
+
+        <div class="contact-box">
+
+            <h3>Let's build something meaningful.</h3>
+
+            <p>
+                Connect with NOVA Technology for software projects,
+                automation opportunities and technology collaboration.
+            </p>
+
+            <a href="https://github.com/David11-sudo"
+               target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+                Visit Our GitHub →
+            </a>
+
+            <p class="location">📍 Nigeria | Available for Remote Projects</p>
+
+        </div>
+
+    </div>
+</section>
+
+</main>
+
+
+<!-- FOOTER -->
+
+<footer class="footer">
+    <div class="container">
+
+        <a href="#home" class="logo">
+            NOVA<span>TECH</span>
+        </a>
+
+        <p>Building Technology. Solving Real Problems.</p>
+
+        <div class="footer-links">
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#services">Services</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+        <p class="copyright">
+            © <span id="year"></span> NOVA Technology.
+            All Rights Reserved.
+        </p>
+
+    </div>
+</footer>
+
+<script src="script.js"></script>
 
 </body>
 </html>
